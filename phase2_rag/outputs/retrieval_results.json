@@ -1,0 +1,438 @@
+{
+ "main": {
+  "dense": {
+   "recall@1": 0.5,
+   "recall@3": 0.6471,
+   "recall@5": 0.7353,
+   "recall@10": 0.8235,
+   "mrr": 0.5895,
+   "n": 34,
+   "per_question": [
+    {
+     "id": "Q01",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q02",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q03",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 2
+    },
+    {
+     "id": "Q04",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q05",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q06",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q07",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q08",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 4
+    },
+    {
+     "id": "Q09",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q10",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 8
+    },
+    {
+     "id": "Q11",
+     "category": "Cap On Liability",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q12",
+     "category": "Cap On Liability",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q13",
+     "category": "Cap On Liability",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q14",
+     "category": "Cap On Liability",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q15",
+     "category": "Renewal Term",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q16",
+     "category": "Renewal Term",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q17",
+     "category": "Renewal Term",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q18",
+     "category": "Renewal Term",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q19",
+     "category": "Exclusivity",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q20",
+     "category": "Exclusivity",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q21",
+     "category": "Exclusivity",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q22",
+     "category": "Exclusivity",
+     "first_gold_rank": 5
+    },
+    {
+     "id": "Q23",
+     "category": "Audit Rights",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q24",
+     "category": "Audit Rights",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q25",
+     "category": "Audit Rights",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q26",
+     "category": "Audit Rights",
+     "first_gold_rank": 8
+    },
+    {
+     "id": "Q27",
+     "category": "Insurance",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q28",
+     "category": "Insurance",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q29",
+     "category": "Insurance",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q30",
+     "category": "Insurance",
+     "first_gold_rank": 2
+    },
+    {
+     "id": "Q31",
+     "category": "Non-Compete",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q32",
+     "category": "Non-Compete",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q33",
+     "category": "Non-Compete",
+     "first_gold_rank": 5
+    },
+    {
+     "id": "Q34",
+     "category": "Non-Compete",
+     "first_gold_rank": 7
+    }
+   ]
+  },
+  "hybrid": {
+   "recall@1": 0.4118,
+   "recall@3": 0.5588,
+   "recall@5": 0.5882,
+   "recall@10": 0.7059,
+   "mrr": 0.4814,
+   "n": 34,
+   "per_question": [
+    {
+     "id": "Q01",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q02",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q03",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q04",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q05",
+     "category": "Anti-Assignment",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q06",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q07",
+     "category": "Termination For Convenience",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q08",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q09",
+     "category": "Termination For Convenience",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q10",
+     "category": "Termination For Convenience",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q11",
+     "category": "Cap On Liability",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q12",
+     "category": "Cap On Liability",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q13",
+     "category": "Cap On Liability",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q14",
+     "category": "Cap On Liability",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q15",
+     "category": "Renewal Term",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q16",
+     "category": "Renewal Term",
+     "first_gold_rank": 5
+    },
+    {
+     "id": "Q17",
+     "category": "Renewal Term",
+     "first_gold_rank": 9
+    },
+    {
+     "id": "Q18",
+     "category": "Renewal Term",
+     "first_gold_rank": 6
+    },
+    {
+     "id": "Q19",
+     "category": "Exclusivity",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q20",
+     "category": "Exclusivity",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q21",
+     "category": "Exclusivity",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q22",
+     "category": "Exclusivity",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q23",
+     "category": "Audit Rights",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q24",
+     "category": "Audit Rights",
+     "first_gold_rank": 9
+    },
+    {
+     "id": "Q25",
+     "category": "Audit Rights",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q26",
+     "category": "Audit Rights",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q27",
+     "category": "Insurance",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q28",
+     "category": "Insurance",
+     "first_gold_rank": 3
+    },
+    {
+     "id": "Q29",
+     "category": "Insurance",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q30",
+     "category": "Insurance",
+     "first_gold_rank": 1
+    },
+    {
+     "id": "Q31",
+     "category": "Non-Compete",
+     "first_gold_rank": 9
+    },
+    {
+     "id": "Q32",
+     "category": "Non-Compete",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q33",
+     "category": "Non-Compete",
+     "first_gold_rank": null
+    },
+    {
+     "id": "Q34",
+     "category": "Non-Compete",
+     "first_gold_rank": null
+    }
+   ]
+  }
+ },
+ "chunking_ablation": [
+  {
+   "chunk_words": 120,
+   "overlap": 30,
+   "n_chunks": 1617,
+   "mode": "dense",
+   "recall@1": 0.4412,
+   "recall@3": 0.5882,
+   "recall@5": 0.7059,
+   "recall@10": 0.8529,
+   "mrr": 0.5576,
+   "n": 34
+  },
+  {
+   "chunk_words": 120,
+   "overlap": 30,
+   "n_chunks": 1617,
+   "mode": "hybrid",
+   "recall@1": 0.3529,
+   "recall@3": 0.6176,
+   "recall@5": 0.7353,
+   "recall@10": 0.7941,
+   "mrr": 0.5003,
+   "n": 34
+  },
+  {
+   "chunk_words": 180,
+   "overlap": 40,
+   "n_chunks": 1210,
+   "mode": "dense",
+   "recall@1": 0.5,
+   "recall@3": 0.6471,
+   "recall@5": 0.7353,
+   "recall@10": 0.8235,
+   "mrr": 0.5895,
+   "n": 34
+  },
+  {
+   "chunk_words": 180,
+   "overlap": 40,
+   "n_chunks": 1210,
+   "mode": "hybrid",
+   "recall@1": 0.4118,
+   "recall@3": 0.5588,
+   "recall@5": 0.5882,
+   "recall@10": 0.7059,
+   "mrr": 0.4814,
+   "n": 34
+  },
+  {
+   "chunk_words": 300,
+   "overlap": 60,
+   "n_chunks": 959,
+   "mode": "dense",
+   "recall@1": 0.5588,
+   "recall@3": 0.7059,
+   "recall@5": 0.7647,
+   "recall@10": 0.8235,
+   "mrr": 0.6476,
+   "n": 34
+  },
+  {
+   "chunk_words": 300,
+   "overlap": 60,
+   "n_chunks": 959,
+   "mode": "hybrid",
+   "recall@1": 0.5,
+   "recall@3": 0.5294,
+   "recall@5": 0.5882,
+   "recall@10": 0.7353,
+   "mrr": 0.5447,
+   "n": 34
+  }
+ ]
+}

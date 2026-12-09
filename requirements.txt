@@ -1,0 +1,24 @@
+# DS-462 Legal & Policy Compliance Assistant (CUAD)
+# Python 3.10+ (developed on 3.13 / Windows CPU; GPU steps on Google Colab T4).
+# On Colab, keep the preinstalled torch; `pip install -r requirements.txt` adds the rest.
+
+# --- core (Phase 1, Phase 2 retrieval/evaluation, Phase 3 prompt stage): runs on CPU
+torch>=2.2                    # local CPU wheel: pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+matplotlib>=3.8
+sentence-transformers==5.1.2  # bge-small-en-v1.5 embeddings
+faiss-cpu>=1.8                # vector index (falls back to exact numpy search if the DLL cannot load)
+rank_bm25==0.2.2              # BM25 for hybrid retrieval (bonus)
+
+# --- LLM stack, pinned together (transformers 5.x needs the `kernels` package, which our Windows policy blocks)
+transformers==4.57.1
+accelerate==1.11.0
+peft==0.17.1
+trl==0.24.0
+datasets==4.3.0
+bitsandbytes==0.48.2          # 4-bit NF4; GPU only (Colab)
+
+# --- evaluation + demo
+rouge_score==0.1.2
+bert_score==0.3.13
+gradio>=5.0
