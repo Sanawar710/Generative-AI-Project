@@ -41,6 +41,15 @@ Causal mask for T=5 (1 = may attend):
 | either party may terminate this agreement | ...upon thirty (30) days written notice to the other party. | ...upon thirty (30) days written notice of termination. |
 | in no event shall | ...either party be liable for any special, incidental, consequential, punitive, punitive, exemplary, exemplary, or consequential damages arising out of or relating to this agreement, whether based on breach of contract, tort | ...either party be liable to the other in connection with an amount of the other party to any amounts paid by nice. |
 
-## Encoder-decoder simplifier
+## Encoder-decoder simplifier (T5/BART-style)
 
-SKIPPED: no checkpoint (needs simplifications.jsonl).
+- Mask test, causal target mask: **PASS**
+- Mask test, source padding invariance (cross-attention ignores source `<pad>`): **PASS**
+
+| Dense clause (validation contract) | Teacher reference | Model output (greedy) |
+|---|---|---|
+| The Escrow Agreement provides that the Escrow Agent shall, under certain circumstances, release the Source Code and related DOCUMENTATION to TELKOM. | Under the Escrow Agreement, the Escrow Agent will release the Source Code and related documentation to TELKOM in specific situations. | the agent must keep accurate accurate, source code, and the source code as per the source code as stated. |
+| At no time during or after the term of this Agreement shall either party challenge or assist others to challenge the other party's Trademarks or the registration thereof or attempt to register any trademarks, marks or... | Neither party can challenge or help others to challenge each other’s trademarks or registrations, nor try to register similar confusing marks during or after this agreement. | during the term, neither party can challenge the trademarks or challenge the marks to challenge the trademarks or try to register similar trademarks or related companies. |
+| Each Party will have the right, upon reasonable notice to the other Party, to visit any location where RESEARCH PROJECT activities are conducted for the purposes of evaluating RESEARCH PROJECT progress and outcomes, a... | Either party can visit research locations with notice to check progress, especially plants in growth chambers, greenhouses, or fields. | both parties must give your business notice to visit your business hours to visit any other patents, including research, or try to leave their own. |
+| 13.2.3.6 you, the Transferee and/or transferee Equity Owner(s) submit to us all information related to the Transfer that we require, including applications; and 13.2.3.7 the Transferee meets our then-current business ... | You and the transferee must provide all required information and applications. The transferee must meet current business requirements and isn't a sanctioned person or competitor. | you must transfer your business, and employees to us to us, and employees, including <unk>, including <unk>, including <unk>, including <unk>, including <unk>. |
+| The Supplier shall maintain general liability insurance of not less than $2,000,000 per occurrence. | (custom, no reference) | supplier must keep $2 million per incident. 2, 000, 000, 000 in total of $2. |

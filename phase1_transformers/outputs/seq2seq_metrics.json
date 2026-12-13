@@ -1,0 +1,21 @@
+{
+ "best_val_loss": 3.7488,
+ "best_epoch": 18,
+ "params": 1399296,
+ "vocab_size": 3696,
+ "n_train": 1681,
+ "n_val": 256,
+ "train_seconds": 1105,
+ "config": {
+  "d_model": 128,
+  "n_heads": 4,
+  "n_layers": 2,
+  "d_ff": 512,
+  "max_len": 128,
+  "dropout": 0.1,
+  "epochs": 30,
+  "lr": 0.0005,
+  "batch_size": 32
+ },
+ "val_perplexity": 42.47
+}

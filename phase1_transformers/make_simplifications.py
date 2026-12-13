@@ -17,7 +17,7 @@ from pathlib import Path
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
-from phase1_transformers.data import SIMPLIFICATIONS, load_cuad, select_clauses_for_simplification
+from phase1_transformers.data import CJK, SIMPLIFICATIONS, load_cuad, select_clauses_for_simplification
 
 TEACHER = "Qwen/Qwen2.5-7B-Instruct"
 SYSTEM = ("You rewrite dense contract clauses into plain English for a reader with no legal training. "
@@ -67,7 +67,7 @@ def main():
                 out = model.generate(**enc, max_new_tokens=96, do_sample=False, pad_token_id=tok.eos_token_id)
             for r, seq in zip(batch, out[:, enc["input_ids"].shape[1]:]):
                 text = re.sub(r"\s+", " ", tok.decode(seq, skip_special_tokens=True)).strip()
-                if 3 <= len(text.split()) <= 60:                   # drop empty / run-away outputs
+                if 3 <= len(text.split()) <= 60 and not CJK.search(text):   # drop empty / run-away / Chinese outputs
                     f.write(json.dumps({**r, "simplified": text, "teacher": TEACHER}) + "\n")
             f.flush()
             print(f"{min(i + args.batch_size, len(todo))}/{len(todo)}")

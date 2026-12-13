@@ -12,6 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CUAD_JSON = ROOT / "data" / "CUADv1.json"
 SIMPLIFICATIONS = Path(__file__).resolve().parent / "data" / "simplifications.jsonl"
+# Qwen sometimes switches to Chinese mid-sentence (65 of 1,999 teacher outputs). Such targets are dropped.
+CJK = re.compile(r"[　-〿㐀-鿿豈-﫿＀-￯]")
 
 # Encoder task: the handout's intents (Refund/Privacy/Warranty/Liability) mapped onto CUAD
 # categories that exist in B2B contracts. Governing Law is left out on purpose: the phrase
@@ -92,6 +94,8 @@ def seq2seq_data(path=SIMPLIFICATIONS):
     with open(path, encoding="utf-8") as f:
         for line in f:
             row = json.loads(line)
+            if CJK.search(row["simplified"]):          # teacher drifted into Chinese
+                continue
             split = "val" if split_of(row["title"], val_pct=10, test_pct=0) == "val" else "train"
             out[split].append((row["clause"], row["simplified"]))
     return out
