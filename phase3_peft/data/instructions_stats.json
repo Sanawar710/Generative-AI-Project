@@ -1,0 +1,27 @@
+{
+ "teacher": "Qwen/Qwen2.5-7B-Instruct",
+ "n_prompts": 635,
+ "n_final": 473,
+ "rejected": {
+  "cites a chunk not in the context": 159,
+  "schema": 1,
+  "does not cite a gold chunk": 2
+ },
+ "by_kind": {
+  "positive": 398,
+  "absent": 50,
+  "off_topic": 25
+ },
+ "by_split": {
+  "train": 405,
+  "val": 68
+ },
+ "eligibility": {
+  "Yes": 273,
+  "Conditional": 47,
+  "No": 78,
+  "Insufficient evidence": 75
+ },
+ "refusal_share": 0.1586,
+ "manual_check": 68
+}

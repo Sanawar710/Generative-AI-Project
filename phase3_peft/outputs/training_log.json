@@ -1,0 +1,104 @@
+{
+ "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "quantization": "4-bit NF4, double quant, fp16 compute",
+ "lora": {
+  "r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "bias": "none",
+  "task_type": "CAUSAL_LM",
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ]
+ },
+ "training": {
+  "num_train_epochs": 2,
+  "learning_rate": 0.0002,
+  "per_device_train_batch_size": 2,
+  "gradient_accumulation_steps": 8,
+  "lr_scheduler_type": "cosine",
+  "warmup_ratio": 0.05,
+  "max_length": 2048,
+  "seed": 42
+ },
+ "effective_batch_size": 16,
+ "trainable_params": 18464768,
+ "total_params": 1562179072,
+ "trainable_percent": 1.182,
+ "n_train": 405,
+ "n_val": 68,
+ "steps": 52,
+ "runtime_minutes": 27.9,
+ "gpu": "Tesla T4",
+ "peak_vram_gb": 9.91,
+ "train_loss": [
+  [
+   5,
+   0.3384
+  ],
+  [
+   10,
+   0.2715
+  ],
+  [
+   15,
+   0.2411
+  ],
+  [
+   20,
+   0.2555
+  ],
+  [
+   25,
+   0.231
+  ],
+  [
+   30,
+   0.1497
+  ],
+  [
+   35,
+   0.2039
+  ],
+  [
+   40,
+   0.1804
+  ],
+  [
+   45,
+   0.1429
+  ],
+  [
+   50,
+   0.1294
+  ]
+ ],
+ "val_loss": [
+  [
+   10,
+   0.22665485739707947
+  ],
+  [
+   20,
+   0.20069018006324768
+  ],
+  [
+   30,
+   0.19328099489212036
+  ],
+  [
+   40,
+   0.18893851339817047
+  ],
+  [
+   50,
+   0.1864314079284668
+  ]
+ ]
+}
